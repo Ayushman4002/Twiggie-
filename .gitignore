@@ -1,0 +1,15 @@
+.env
+.env.*
+!.env.example
+venv/
+.venv*/
+node_modules/
+dist/
+__pycache__/
+*.pyc
+
+evals/results.json
+.pytest_cache/
+.vscode/
+*.log
+evals/*-local.json

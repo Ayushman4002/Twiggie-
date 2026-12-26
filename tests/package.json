@@ -1,0 +1,14 @@
+{
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node sql_integration.mjs ../backend/sql/UPGRADE.sql",
+    "test:browser": "node browser_smoke.cjs"
+  },
+  "dependencies": {
+    "@electric-sql/pglite": "0.6.4"
+  },
+  "devDependencies": {
+    "playwright": "^1.56.0"
+  }
+}
